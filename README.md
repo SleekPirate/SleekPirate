@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I’m Jeneal Mentor
 
-<!--
-**SleekPirate/SleekPirate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an IT Support Specialist with a strong interest in breaking into Cybersecurity. I enjoy problem-solving, learning how systems work, and securing them.
 
-Here are some ideas to get you started:
+🔭 What I’m Currently Working On
+I’m currently improving my IT support skills, building technical projects, and learning cybersecurity fundamentals.  
+You can view my work here: https://inforcentrejeneal.netlify.app/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tools & Technologies I Use
+- 💻 Web: HTML, CSS, JavaScript  
+- ⚙️ IT Support & Troubleshooting  
+- 🧰 Git & GitHub  
+- 🖥️ Windows & Linux  
+- 🌐 Networking fundamentals  
+- 🔐 Cybersecurity basics (learning)
+
+📫 How to Reach Me
+- 🌐 Portfolio: https://inforcentrejeneal.netlify.app/  
+- 💼 GitHub: https://github.com/sleekpirate   
+- 🔗 LinkedIn: www.linkedin.com/in/jeneal-mentor-141202jm
+
+Always learning, always improving.
+
